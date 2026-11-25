@@ -9,7 +9,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Adão L. L. Couto | Currículo e perfil profissional</title>
-<meta content="Currículo e perfil profissional de Adão L. L. Couto, médico pediatra e mestre em Ciências da Saúde. Experiência clínica, docência médica, publicações e tecnologia em saúde." name="description"/>
+<meta content="Adão Luiz Lopes Couto — médico pediatra e mestre em Ciências da Saúde, com experiência em terapia intensiva neonatal e pediátrica, docência universitária, produção científica e desenvolvimento de aplicações médicas." name="description"/>
 <meta content="Adão L. L. Couto" name="author"/>
 <style>
     :root {
@@ -347,6 +347,17 @@
       .link-card { transition: none; }
       .link-card:hover { transform: none; }
     }
+    /* Desktop: a area rolavel termina antes dos controles fixos. */
+    @media screen and (min-width: 861px) {
+      .slide {
+        inset: var(--top-clearance) 0 var(--nav-clearance);
+        padding-top: 0;
+        padding-bottom: 0;
+        overflow-y: auto;
+      }
+      .links-slide { padding-bottom: 0; }
+    }
+
     @page { size: A4; margin: 16mm; }
     @media print {
       :root { --text: #142033; --muted: #334155; --soft: #475569; --blue: #1d4ed8; --line: #cbd5e1; }
@@ -409,7 +420,7 @@
 <div>
 <div class="kicker" data-i18n="t100">🩺 Perfil acadêmico e profissional</div>
 <h1>Adão L. L. <span>Couto</span></h1>
-<p class="lead" data-i18n="t101">Médico pediatra e mestre em Ciências da Saúde, com experiência em terapia intensiva pediátrica e neonatal, assistência hospitalar, docência médica e desenvolvimento de ferramentas digitais aplicadas à saúde.</p>
+<p class="lead" data-i18n="t101">Médico pediatra e mestre em Ciências da Saúde, com formação em Saúde da Família e trajetória profissional na assistência hospitalar e em terapia intensiva neonatal e pediátrica. Possui mais de 14 anos de experiência em docência universitária e atua no desenvolvimento de aplicações e ferramentas digitais voltadas à educação médica e ao apoio à prática clínica.</p>
 <div class="chips cover-chips"><span class="chip" data-i18n="t102">Pediatria</span><span class="chip" data-i18n="t103">Terapia intensiva</span><span class="chip" data-i18n="t104">Produção acadêmica</span><span class="chip" data-i18n="t105">Tecnologia em saúde</span></div>
 </div>
 <aside class="panel"><div aria-hidden="true" class="portrait">AC</div>
@@ -430,8 +441,8 @@
 <h2 data-i18n="t54">Projetos e <span>contato</span>.</h2>
 </div>
 <div class="panel links">
-<a class="link-card" href="https://github.com/adaollc" rel="noopener" target="_blank">
-<span>💻 GitHub</span><small>@adaollc</small>
+<a class="link-card" href="https://github.com/adaocouto" rel="noopener" target="_blank">
+<span>💻 GitHub</span><small>@adaocouto</small>
 </a>
 <a class="link-card" href="mailto:adaollc@gmail.com">
 <span data-i18n="t55">✉️ E-mail</span><small>adaollc@gmail.com</small>
@@ -573,7 +584,7 @@
 };
     Object.assign(ENGLISH_TEXT, {
       "t100": "🩺 Academic and professional profile",
-      "t101": "Pediatrician and Master of Health Sciences, with experience in pediatric and neonatal intensive care, hospital medicine, medical teaching, and development of digital tools for healthcare.",
+      "t101": "Pediatrician with a master’s degree in Health Sciences and postgraduate training in Family Health, with a professional background in hospital care and neonatal and pediatric intensive care. Has over 14 years of university teaching experience and develops applications and digital tools for medical education and clinical practice support.",
       "t102": "Pediatrics",
       "t103": "Intensive care",
       "t104": "Academic work",
@@ -688,7 +699,7 @@
         ? 'Adão L. L. Couto | Résumé and Professional Profile'
         : 'Adão L. L. Couto | Currículo e perfil profissional';
       if (descriptionMeta) descriptionMeta.content = english
-        ? 'Résumé and professional profile of Adão L. L. Couto, pediatrician and Master of Health Sciences, with clinical experience, past teaching roles, publications, and healthcare technology.'
+        ? 'Adão Luiz Lopes Couto — pediatrician with a master’s degree in Health Sciences, experience in neonatal and pediatric intensive care, university teaching, scientific publications, and medical application development.'
         : originalDescription;
 
       ORIGINAL_PORTUGUESE.forEach((ptHtml, element) => {
